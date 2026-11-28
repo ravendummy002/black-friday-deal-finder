@@ -1,6 +1,6 @@
 // DealScout — a Black Friday deal finder for make.fun's black-friday-deal-finder-01.
 // Node 22, standard library only. The site lives in app/ as plain static files a
-// browser opens at app/index.html (ES modules, CSS, no build step), its 25 deals held
+// browser opens at app/index.html (ES modules, CSS, no build step), its 27 deals held
 // in app/data.js with the store, link, sale price, usual price, check time and source
 // for each. Nothing the site runs, styles or shows loads over the network.
 //
